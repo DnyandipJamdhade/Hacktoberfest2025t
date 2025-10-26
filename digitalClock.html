@@ -1,0 +1,24 @@
+<!-- digitalClock.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital Clock</title>
+<style>
+  body { background: black; color: lime; font-family: monospace; text-align: center; margin-top: 200px; }
+  #clock { font-size: 4em; }
+</style>
+</head>
+<body>
+  <h1 id="clock"></h1>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      document.getElementById('clock').textContent = now.toLocaleTimeString();
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+</body>
+</html>
